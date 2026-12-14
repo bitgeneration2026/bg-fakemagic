@@ -1,0 +1,20 @@
+{
+  "name": "BG_FakeMagic v4.1",
+  "short_name": "BG_FakeMagic",
+  "description": "⚠️ Білім беру разоблачителі. Тек демо.",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0d1117",
+  "theme_color": "#0d1117",
+  "lang": "kk",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

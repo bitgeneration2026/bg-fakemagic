@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="kk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0d1117">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="BG_FakeMagic">
+<title>BG_FakeMagic — iPhone қосымшасы</title>
+<link rel="manifest" href="./manifest.json">
+<link rel="icon" href="./icon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="./icon.svg">
+<style>
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,sans-serif;
+       background:#0d1117;color:#c9d1d9;line-height:1.6;padding:16px;
+       padding-bottom:env(safe-area-inset-bottom)}
+  .wrap{max-width:720px;margin:0 auto}
+  .warn{background:linear-gradient(90deg,#3d1a1a,#2a1414);
+        border-left:5px solid #f85149;padding:16px;border-radius:10px;margin:12px 0 20px}
+  .warn b{color:#f85149}
+  .warn .demo{display:inline-block;background:#f85149;color:#fff;
+              padding:5px 12px;border-radius:6px;font-weight:700;
+              margin-top:10px;font-size:.9em}
+  h1{color:#58a6ff;font-size:1.5em;margin:10px 0 4px}
+  h2{color:#58a6ff;font-size:1.15em;margin:28px 0 10px;
+     padding-bottom:6px;border-bottom:1px solid #30363d}
+  .sub{color:#8b949e;font-size:.95em;margin-bottom:18px}
+  .grid{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+  .card{background:#161b22;border:1px solid #30363d;border-radius:10px;padding:14px}
+  .card .l{color:#8b949e;font-size:.75em;text-transform:uppercase;letter-spacing:.5px}
+  .card .v{color:#f85149;font-weight:700;font-size:1.05em;margin-top:4px}
+  .btn{display:block;width:100%;text-align:center;background:#238636;color:#fff;
+       padding:16px;border-radius:10px;text-decoration:none;font-weight:700;
+       margin:10px 0;border:none;font-size:1em;cursor:pointer}
+  .btn:active{background:#2ea043}
+  .btn-out{background:transparent;border:1px solid #30363d;color:#c9d1d9}
+  .btn-tg{background:#229ed9}
+  ol{list-style:none;counter-reset:s;padding:0}
+  ol li{counter-increment:s;position:relative;padding:10px 0 10px 44px;
+        border-bottom:1px solid #30363d}
+  ol li:last-child{border:none}
+  ol li::before{content:counter(s);position:absolute;left:0;top:10px;width:30px;height:30px;
+                background:#238636;color:#fff;border-radius:50%;display:flex;
+                align-items:center;justify-content:center;font-weight:800}
+  .math{background:#161b22;border:1px solid #30363d;border-radius:10px;
+        padding:16px;font-family:Consolas,monospace;font-size:.88em;line-height:1.8;overflow-x:auto}
+  .math .bad{color:#f85149;font-weight:700}
+  .math .good{color:#3fb950}
+  .note{background:#161b22;border-left:4px solid #f0b429;padding:12px 14px;
+        border-radius:6px;margin:12px 0;font-size:.92em}
+  .note b{color:#f0b429}
+  footer{color:#8b949e;font-size:.82em;text-align:center;margin:32px 0 16px;
+         padding-top:16px;border-top:1px solid #30363d}
+  footer a{color:#58a6ff;text-decoration:none}
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <div class="warn">
+    <b>⚠️ БҰЛ САУДА БОТЫ ЕМЕС</b><br>
+    Білім беру экспонаты — инфоцыган скальпер-ботының моделі.
+    Мақсаты: депозиттің қалай жойылатынын көрсету.<br>
+    <span class="demo">ТЕК ДЕМО. НАҚТЫ ШОТҚА — ЕШҚАШАН.</span>
+  </div>
+
+  <h1>BG_FakeMagic <span style="font-size:.55em;background:#238636;
+      padding:3px 8px;border-radius:5px;vertical-align:middle">v4.1</span></h1>
+  <div class="sub">iPhone-дағы басқару қабықшасы. Боттың өзі Windows/VPS-те жүреді.</div>
+
+  <div class="grid">
+    <div class="card"><div class="l">TP / SL</div><div class="v">30 / 500</div></div>
+    <div class="card"><div class="l">Мартингейл</div><div class="v">× 1.5</div></div>
+    <div class="card"><div class="l">Hedge</div><div class="v">2 позиция</div></div>
+    <div class="card"><div class="l">Сигнал</div><div class="v">M1 · 1440/күн</div></div>
+  </div>
+
+  <h2>🔐 MetaTrader 5-ке кіру</h2>
+  <div class="note">
+    <b>⚠️ Ескерту:</b> MT5 логині мен құпиясөзін осы бетке енгізбеңіз.
+    Кіру тек ресми MetaTrader 5 қосымшасының ішінде жасалады.
+  </div>
+  <ol>
+    <li>Төмендегі батырмамен <b>MetaTrader 5</b>-ті ашыңыз</li>
+    <li><b>File → Open an Account → Demo</b> таңдаңыз</li>
+    <li>Брокер берген логин/құпиясөзді <b>MT5 ішінде</b> енгізіңіз</li>
+    <li>Демо-шот ашылған соң осы бетке оралыңыз</li>
+  </ol>
+
+  <a class="btn" href="https://apps.apple.com/app/metatrader-5/id413251709"
+     target="_blank">📲 MetaTrader 5-ті ашу / жүктеу</a>
+
+  <a class="btn btn-out" href="https://www.metatrader5.com/kk/download"
+     target="_blank">🌐 MT5 ресми сайты</a>
+
+  <h2>📊 Неге бот жоғалтады</h2>
+  <div class="math">
+    TP = 30 пункт → <span class="good">+$0.30</span> (0.01 лотта)<br>
+    SL = 500 пункт → <span class="bad">−$5.00</span> (0.01 лотта)<br>
+    Қатынас: 1 пайда = 16.7 залал<br><br>
+    Залалсыз болу үшін винрейт:<br>
+    <span class="bad">500 / (500 + 30) = 94.3%</span><br>
+    RSI mean-reversion нақты: <span class="good">65–75%</span><br>
+    Матожидание: <span class="bad">0.7·30 − 0.3·500 = −129 пт</span><br><br>
+    <span class="bad">→ Кез келген депозитте ақыр соңында НӨЛ.</span>
+  </div>
+
+  <h2>⏱ Қашан жоғалады</h2>
+  <div class="math">
+    1–5 күн: «Бот табысты!» — баланс сәл өседі<br>
+    5–15 күн: жай минус, мартингейл лотты көтереді<br>
+    15–30 күн: <span class="bad">💀 апат — шот жойылады</span><br><br>
+    $100 → 3–7 күн · $500 → 10–20 күн · $1000 → 15–30 күн
+  </div>
+
+  <h2>🚀 Орнату (ботты Windows/VPS-те)</h2>
+  <ol>
+    <li>Windows VPS алыңыз (€4–5/ай) немесе таныс адамның Windows-ын қолданыңыз</li>
+    <li>MetaTrader 5 орнатыңыз, демо-шот ашыңыз</li>
+    <li><b>BG_FakeMagic_DEMO_ONLY.ex5</b> файлын MQL5\Experts\ папкасына салыңыз</li>
+    <li>MT5 → Навигатор → Обновить → графикке M1-ге сүйреңіз</li>
+    <li>AutoTrading (Ctrl+E) қосыңыз</li>
+  </ol>
+
+  <h2>💬 Байланыс</h2>
+  <a class="btn btn-tg" href="https://t.me/bit_generation" target="_blank">
+    Telegram-каналды ашу
+  </a>
+
+  <footer>
+    © 2026 Bit_Generation — білім беру жобасы · MIT License<br>
+    Автор нақты шоттарда қолдануға жауапты емес.<br>
+    <b>ТЕК ДЕМО.</b>
+  </footer>
+
+</div>
+
+<script>
+if ('serviceWorker' in navigator) {
+  window.addEventListener('load', () => {
+    navigator.serviceWorker.register('./service-worker.js')
+      .catch(() => {});
+  });
+}
+</script>
+</body>
+</html>
